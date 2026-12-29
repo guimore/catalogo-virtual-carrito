@@ -1,70 +1,93 @@
 {
   "negocio": {
-    "nombre": "Mi Negocio Demo",
-    "eslogan": "Calidad y atención rápida en tu barrio",
+    "nombre": "Bodegón & Mostrador Demo",
+    "eslogan": "Platos al toque, bebidas frías y pedido directo",
     "whatsapp": "5491158360957",
     "direccion": "Av. Rivadavia 1234, CABA",
-    "horario": "Lun a Sáb de 9:00 a 20:00 hs",
+    "horario": "Lun a Sáb de 11:30 a 23:30 hs",
     "moneda": "$",
-    "mensajeSaludo": "Hola! Te escribo desde el catálogo web. Quiero consultar por:"
+    "mensajeSaludo": "Hola! Te escribo desde el catálogo web. Quiero pedir:"
   },
   "productos": [
     {
       "id": 1,
-      "nombre": "Producto / Servicio Estrella",
-      "categoria": "Destacados",
-      "precio": 12500,
-      "descripcion": "Descripción corta y clara de qué incluye este producto o servicio.",
-      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Producto+1",
-      "disponible": true
+      "nombre": "Milanesa Completa con Papas",
+      "categoria": "Platos",
+      "precio": 14500,
+      "descripcion": "Con jamón, muzza, huevo frito y porción de papas.",
+      "imagen": "./assets/img/platos/plato1.jpg",
+      "disponible": true,
+      "demo": true
     },
     {
       "id": 2,
-      "nombre": "Promo Especial",
-      "categoria": "Promos",
-      "precio": 18000,
-      "descripcion": "Ideal para destacar ofertas de la semana o combos con descuento.",
-      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Promo+2",
-      "disponible": true
+      "nombre": "Lomo Saltado al Wok",
+      "categoria": "Platos",
+      "precio": 16800,
+      "descripcion": "Salteado clásico con arroz y papas doradas.",
+      "imagen": "./assets/img/platos/plato2.jpg",
+      "disponible": true,
+      "demo": true
     },
     {
       "id": 3,
-      "nombre": "Servicio Básico",
-      "categoria": "Servicios",
-      "precio": 8500,
-      "descripcion": "Opción rápida y accesible con entrega en el día.",
-      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Servicio+3",
-      "disponible": true
+      "nombre": "Gaseosa Cola 1.5 L",
+      "categoria": "Bebidas",
+      "precio": 3800,
+      "descripcion": "Botella fría ideal para acompañar combos.",
+      "imagen": "./assets/img/bebidas/coca15.jpg",
+      "disponible": true,
+      "demo": true
     },
     {
       "id": 4,
-      "nombre": "Opción Premium",
-      "categoria": "Destacados",
-      "precio": 25000,
-      "descripcion": "La alternativa más completa con garantía incluida.",
-      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Premium+4",
-      "disponible": true
+      "nombre": "Agua Mineral sin Gas 500 ml",
+      "categoria": "Bebidas",
+      "precio": 1800,
+      "descripcion": "Bien fría para envío o retiro en mostrador.",
+      "imagen": "./assets/img/bebidas/aguamineral.jpg",
+      "disponible": true,
+      "demo": true
     },
-
-{
+    {
       "id": 5,
-      "nombre": "Combo Mediodía",
-      "categoria": "Promos",
-      "precio": 15000,
-      "descripcion": "Ideal para ofrecer un combo rápido de lunes a viernes.",
-      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Combo+5",
-      "disponible": true
+      "nombre": "Cerveza Rubia Lata 473 ml",
+      "categoria": "Bebidas",
+      "precio": 2900,
+      "descripcion": "Lager bien fría. Consultá por pack de 6.",
+      "imagen": "./assets/img/bebidas/cervezalata.jpg",
+      "disponible": true,
+      "demo": true
     },
     {
       "id": 6,
-      "nombre": "Pack Familiar",
-      "categoria": "Destacados",
-      "precio": 32000,
-      "descripcion": "Presentación grande para compartir con envío o retiro.",
-      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Pack+6",
-      "disponible": true
+      "nombre": "Cerveza IPA Artesanal 473 ml",
+      "categoria": "Bebidas",
+      "precio": 3600,
+      "descripcion": "Perfil cítrico y amargor balanceado.",
+      "imagen": "./assets/img/bebidas/cervezarubia.jpg",
+      "disponible": true,
+      "demo": true
+    },
+    {
+      "id": 7,
+      "nombre": "Porción de Papas Fritas",
+      "categoria": "Extras",
+      "precio": 5200,
+      "descripcion": "Crocantes por fuera, ideales para compartir.",
+      "imagen": "./assets/img/extras/papasfritas.jpg",
+      "disponible": true,
+      "demo": true
+    },
+    {
+      "id": 8,
+      "nombre": "Combo Mediodía + Gaseosa",
+      "categoria": "Promos",
+      "precio": 15900,
+      "descripcion": "Plato del día + bebida individual de lunes a viernes.",
+      "imagen": "./assets/img/promos/combo2.jpg",
+      "disponible": true,
+      "demo": true
     }
-
-
   ]
 }
