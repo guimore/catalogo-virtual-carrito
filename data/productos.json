@@ -44,6 +44,27 @@
       "descripcion": "La alternativa más completa con garantía incluida.",
       "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Premium+4",
       "disponible": true
+    },
+
+{
+      "id": 5,
+      "nombre": "Combo Mediodía",
+      "categoria": "Promos",
+      "precio": 15000,
+      "descripcion": "Ideal para ofrecer un combo rápido de lunes a viernes.",
+      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Combo+5",
+      "disponible": true
+    },
+    {
+      "id": 6,
+      "nombre": "Pack Familiar",
+      "categoria": "Destacados",
+      "precio": 32000,
+      "descripcion": "Presentación grande para compartir con envío o retiro.",
+      "imagen": "https://placehold.co/600x400/e9ecef/212529?text=Pack+6",
+      "disponible": true
     }
+
+
   ]
 }
