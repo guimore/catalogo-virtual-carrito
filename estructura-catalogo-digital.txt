@@ -1,0 +1,24 @@
+catalogo-digital/
+├── index.html
+├── assets/
+│   ├── css/
+│   │   └── styles.css
+│   ├── js/
+│   │   └── app.js
+│   └── img/
+│       └── logo.png          (opcional, podés poner cualquier imagen después)
+└── data/
+    └── productos.json
+	---------------------
+	catalogo-digital/
+├── index.html          # Estructura base + Bootstrap
+├── assets/
+│   ├── css/
+│   │   └── styles.css  # Variables de color de la marca
+│   ├── js/
+│   │   └── app.js      # Lógica de renderizado, filtros y link a WhatsApp
+│   └── img/            # Logo y fotos de los productos (en WebP o JPG liviano)
+└── data/
+    └── productos.json  # Datos del negocio y catálogo (lo único que editás por cliente)
+	--------------------------------------------------------------------------------------
+	
