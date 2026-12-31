@@ -122,3 +122,27 @@ body {
     padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
   }
 }
+/* Etiquetas sobre la foto del producto */
+.card-img-wrapper {
+  position: relative;
+}
+
+.badge-etiqueta {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35em 0.65em;
+  border-radius: 6px;
+}
+
+/* Producto sin stock */
+.card-sin-stock {
+  opacity: 0.6;
+}
+
+.card-sin-stock img {
+  filter: grayscale(100%);
+}
