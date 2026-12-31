@@ -16,8 +16,8 @@
       <h1 id="nombre-negocio" class="h2 fw-bold mb-1">Cargando...</h1>
       <p id="eslogan-negocio" class="mb-3 opacity-75"></p>
       <a id="btn-wsp-header" href="https://wa.me/5491158360957?text=Hola!%20Te%20escribo%20desde%20el%20cat%C3%A1logo%20web." target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm fw-semibold rounded-pill px-4">
-  Consultar por WhatsApp
-</a>
+        Consultar por WhatsApp
+      </a>
     </div>
   </header>
 
@@ -38,6 +38,58 @@
     </div>
   </footer>
 
+  <!-- Botón flotante del carrito -->
+  <button
+    id="btn-abrir-carrito"
+    class="btn btn-success position-fixed bottom-0 end-0 m-3 shadow-lg d-none"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#modalCarrito"
+  >
+    Ver pedido (<span id="carrito-count">0</span>) · <strong id="carrito-total">$0</strong>
+  </button>
+
+  <!-- Modal del carrito -->
+  <div class="modal fade" id="modalCarrito" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Tu pedido</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div id="carrito-items"></div>
+          <hr>
+          <div class="mb-2">
+            <label class="form-label small mb-1" for="entrega-tipo">Entrega</label>
+            <select id="entrega-tipo" class="form-select form-select-sm">
+              <option value="Retiro en local">Retiro en local</option>
+              <option value="Envío a domicilio">Envío a domicilio</option>
+            </select>
+          </div>
+          <div class="mb-2">
+            <input id="cliente-nombre" type="text" class="form-control form-control-sm" placeholder="Tu nombre (opcional)">
+          </div>
+          <div>
+            <input id="cliente-nota" type="text" class="form-control form-control-sm" placeholder="Aclaración (ej. sin cebolla, billete de $20.000)">
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <div>
+            <small class="text-muted d-block">Total</small>
+            <strong id="modal-total">$0</strong>
+          </div>
+          <div class="d-flex gap-2">
+            <button id="btn-vaciar-carrito" type="button" class="btn btn-outline-secondary btn-sm">Vaciar</button>
+            <button id="btn-enviar-whatsapp" type="button" class="btn btn-success btn-sm">Enviar por WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS + lógica de la app -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/app.js"></script>
 </body>
 </html>

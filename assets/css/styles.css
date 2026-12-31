@@ -9,6 +9,7 @@ body {
   background-color: var(--color-fondo);
   color: var(--color-texto);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
 }
 
 .hero-header {
@@ -23,9 +24,11 @@ body {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.card-producto:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+@media (hover: hover) {
+  .card-producto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
 }
 
 .card-producto img {
@@ -48,6 +51,7 @@ body {
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--color-primario);
+  white-space: nowrap;
 }
 
 .btn-wsp {
@@ -57,7 +61,8 @@ body {
   border: none;
 }
 
-.btn-wsp:hover {
+.btn-wsp:hover,
+.btn-wsp:focus-visible {
   background-color: #157347;
   color: #fff;
 }
@@ -66,4 +71,54 @@ body {
   background-color: var(--color-primario);
   color: #fff;
   border-color: var(--color-primario);
+}
+
+/* Botón flotante del carrito */
+#btn-abrir-carrito {
+  z-index: 1040;
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  border-radius: 999px;
+  padding: 0.7rem 1.15rem;
+  margin-bottom: calc(1rem + env(safe-area-inset-bottom, 0px)) !important;
+}
+
+#btn-abrir-carrito:hover,
+#btn-abrir-carrito:focus-visible {
+  background-color: #157347;
+  border-color: #157347;
+}
+
+/* Modal del carrito en celular vs PC */
+#modalCarrito .modal-content {
+  border-radius: 16px;
+}
+
+#modalCarrito .btn {
+  min-height: 36px;
+}
+
+@media (max-width: 575.98px) {
+  #btn-abrir-carrito {
+    left: 1rem;
+    right: 1rem;
+    width: calc(100% - 2rem);
+    text-align: center;
+  }
+
+  #modalCarrito .modal-dialog {
+    margin: 0;
+    max-width: 100%;
+    height: 100%;
+  }
+
+  #modalCarrito .modal-content {
+    height: 100%;
+    border: none;
+    border-radius: 16px 16px 0 0;
+  }
+
+  #modalCarrito .modal-footer {
+    padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  }
 }
