@@ -23,9 +23,6 @@
 
   <!-- Contenido principal -->
   <main class="container py-4">
-    <!-- Filtros -->
-     <!-- Contenido principal -->
-  <main class="container py-4">
     <!-- Buscador en vivo -->
     <div class="row justify-content-center mb-3">
       <div class="col-12 col-md-6">
@@ -40,11 +37,6 @@
     </div>
 
     <!-- Filtros -->
-    <div id="filtros-categorias" class="d-flex flex-wrap gap-2 justify-content-center mb-4"></div>
-
-    <!-- Grilla de productos -->
-    <div id="lista-productos" class="row g-4"></div>
-  </main>
     <div id="filtros-categorias" class="d-flex flex-wrap gap-2 justify-content-center mb-4"></div>
 
     <!-- Grilla de productos -->
@@ -91,17 +83,27 @@
           <div class="mb-2">
             <input id="cliente-nombre" type="text" class="form-control form-control-sm" placeholder="Tu nombre (opcional)">
           </div>
-          <div>
+          <div class="mb-2">
             <input id="cliente-nota" type="text" class="form-control form-control-sm" placeholder="Aclaración (ej. sin cebolla, billete de $20.000)">
           </div>
-        </div>
-        <div class="modal-footer d-flex justify-content-between">
           <div>
-            <small class="text-muted d-block">Total</small>
-            <strong id="modal-total">$0</strong>
+            <input
+              id="cliente-whatsapp"
+              type="tel"
+              class="form-control form-control-sm"
+              placeholder="Tu WhatsApp para copia (ej. 5491155554444)"
+              inputmode="numeric"
+            />
           </div>
-          <div class="d-flex gap-2">
+        </div>
+        <div class="modal-footer d-flex flex-column align-items-stretch gap-2">
+          <div class="d-flex justify-content-between align-items-center">
+            <small class="text-muted">Total</small>
+            <strong id="modal-total" class="fs-5">$0</strong>
+          </div>
+          <div class="d-flex flex-wrap justify-content-end gap-2">
             <button id="btn-vaciar-carrito" type="button" class="btn btn-outline-secondary btn-sm">Vaciar</button>
+            <button id="btn-enviar-cliente-whatsapp" type="button" class="btn btn-outline-success btn-sm">Copia a mi WhatsApp</button>
             <button id="btn-enviar-whatsapp" type="button" class="btn btn-success btn-sm">Enviar por WhatsApp</button>
           </div>
         </div>
@@ -114,3 +116,4 @@
   <script src="assets/js/app.js"></script>
 </body>
 </html>
+```[cite: 5]

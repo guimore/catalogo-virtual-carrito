@@ -14,6 +14,11 @@ function escaparHTML(texto) {
     .replace(/'/g, "&#39;");
 }
 
+function normalizarTelefonoWA(raw) {
+  const digits = String(raw || "").replace(/\D+/g, "");
+  return digits.length >= 8 ? digits : "";
+}
+
 function getStorageKey() {
   const slug = (datosGlobales?.negocio?.nombre || "catalogo")
     .toLowerCase()
@@ -301,6 +306,7 @@ function construirMensajeWhatsApp() {
   const saludo = negocio.mensajeSaludo || "Hola! Quiero hacer este pedido:";
   const entrega = document.getElementById("entrega-tipo")?.value || "Retiro en local";
   const nombre = document.getElementById("cliente-nombre")?.value.trim() || "";
+  const telCliente = normalizarTelefonoWA(document.getElementById("cliente-whatsapp")?.value);
   const nota = document.getElementById("cliente-nota")?.value.trim() || "";
   const total = carrito.reduce((acc, item) => acc + item.precio * item.cantidad, 0);
 
@@ -314,6 +320,7 @@ function construirMensajeWhatsApp() {
   ];
 
   if (nombre) lineas.push(`Nombre: ${nombre}`);
+  if (telCliente) lineas.push(`WhatsApp cliente: ${telCliente}`);
   if (nota) lineas.push(`Nota: ${nota}`);
 
   return encodeURIComponent(lineas.join("\n"));
@@ -341,6 +348,21 @@ function inicializarEventosCarrito() {
   document.getElementById("btn-vaciar-carrito")?.addEventListener("click", () => {
     carrito = [];
     guardarCarrito();
+  });
+
+  document.getElementById("btn-enviar-cliente-whatsapp")?.addEventListener("click", () => {
+    if (!carrito.length) return;
+    const rawPhone = document.getElementById("cliente-whatsapp")?.value;    const phoneCliente = normalizarTelefonoWA(rawPhone);
+    if (!phoneCliente) {
+      alert("Ingresá tu número de WhatsApp con código de país (ej. 54911...).");
+      document.getElementById("cliente-whatsapp")?.focus();
+      return;
+    }
+
+    const textoBase = decodeURIComponent(construirMensajeWhatsApp());
+    const copia = `Copia de tu pedido:\n\n${textoBase}`;
+    const url = `https://wa.me/${phoneCliente}?text=${encodeURIComponent(copia)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
   });
 
   document.getElementById("btn-enviar-whatsapp")?.addEventListener("click", () => {
